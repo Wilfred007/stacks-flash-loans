@@ -6,7 +6,7 @@
 (define-constant STX_FLASH_FEES_PIPS u5000) ;; 5000 pips = 0.5% interest
 (define-constant SIP010_FLASH_FEES_PIPS u10000) ;; 10000 pips = 1% interest
 
-(define-constant ERR_INSUFFICIENT_BALANCE (err u101))
+(define-constant ERR_INSUFFICIENT_BALANCE (err u101))   ;;Indicates not enough funds
 (define-constant ERR_OUTBOUND_TRANFER_FAILED (err u102))
 (define-constant ERR_FLASHER_CALLBACK_FAILED (err u103))
 (define-constant ERR_INBOUND_TRANFER_FAILED (err u104))
